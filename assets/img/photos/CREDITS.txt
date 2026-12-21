@@ -1,0 +1,25 @@
+PHOTO CREDITS / LICENSE
+=======================
+The three remaining scene photographs in this folder are from Pexels
+(https://www.pexels.com) under the Pexels Free License:
+https://www.pexels.com/license/
+
+- Free for commercial and non-commercial use
+- No permission or attribution required
+- Files are stored locally; the site makes no external image requests
+
+Current usage (editorial / lifestyle scenes only):
+  scene-hero.jpg  Pexels 36826262 — Hero full-bleed background
+  scene-cap.jpg   Pexels 3370153  — "Why us" wide photograph
+  scene-band.jpg  Pexels 5117899  — Partnership band background
+
+The 5 product cards, 3 category cards and the product dialog now use the
+real product photography supplied by the user, stored as
+assets/img/products/01.jpg ... 05.jpg. All Chinese copy and third-party brand
+marks in those images were removed and replaced with English copy and the
+ZOWIN logo. The earlier Pexels "card reference" photos have been removed.
+
+The lifestyle scenes above are still illustrative, not ZOWIN product photos.
+Before going live, consider replacing them with your own on-bike / brand
+photography for accurate buyer representation and stronger Alibaba.com
+compliance.
